@@ -1,0 +1,140 @@
+{
+  "apiVersion": 1,
+  "author": "Palash",
+  "help": "Tokyo Night colours with the JetBrains Mono font. Colours and font only; no code runs.",
+  "homepage": "https://github.com/profile-palash/langplayer-plugin-theme-tokyo-night",
+  "hosts": [],
+  "id": "org.langplayer.theme.tokyo-night",
+  "name": "Tokyo Night",
+  "permissions": [],
+  "settings": [
+    {
+      "default": "night",
+      "help": "Night, Storm, or Light.",
+      "key": "variant",
+      "label": "Variant",
+      "options": [
+        {
+          "label": "Night",
+          "value": "night"
+        },
+        {
+          "label": "Storm",
+          "value": "storm"
+        },
+        {
+          "label": "Light",
+          "value": "light"
+        }
+      ],
+      "type": "choice"
+    }
+  ],
+  "theme": {
+    "font": {
+      "family": "JetBrains Mono",
+      "file": "fonts/JetBrainsMono.ttf"
+    },
+    "variants": [
+      {
+        "colors": {
+          "accent": "#7aa2f7",
+          "activeRow": "#292e42",
+          "amber": "#e0af68",
+          "bg": "#1a1b26",
+          "border": "#3b4261",
+          "cinemaPill": "#d91a1b26",
+          "cueActive": "#c0caf5",
+          "cueSegment": "#80565f89",
+          "cyan": "#7dcfff",
+          "glass": "#14c0caf5",
+          "glassStrong": "#29c0caf5",
+          "green": "#9ece6a",
+          "hoverWash": "#1f7aa2f7",
+          "muted": "#9aa5ce",
+          "overlayMuted": "#a9b1d6",
+          "overlayText": "#e6ebff",
+          "panel": "#24283b",
+          "panel2": "#292e42",
+          "raised": "#343a52",
+          "red": "#f7768e",
+          "text": "#c0caf5",
+          "tooltipBg": "#c0caf5",
+          "tooltipText": "#1a1b26",
+          "translation": "#ff9e64",
+          "translationOverlay": "#ff9e64"
+        },
+        "id": "night",
+        "label": "Night",
+        "mode": "dark"
+      },
+      {
+        "colors": {
+          "accent": "#7aa2f7",
+          "activeRow": "#2f354d",
+          "amber": "#e0af68",
+          "bg": "#24283b",
+          "border": "#414868",
+          "cinemaPill": "#d924283b",
+          "cueActive": "#c0caf5",
+          "cueSegment": "#80565f89",
+          "cyan": "#7dcfff",
+          "glass": "#14c0caf5",
+          "glassStrong": "#29c0caf5",
+          "green": "#9ece6a",
+          "hoverWash": "#1f7aa2f7",
+          "muted": "#9aa5ce",
+          "overlayMuted": "#a9b1d6",
+          "overlayText": "#e6ebff",
+          "panel": "#292e42",
+          "panel2": "#2f354d",
+          "raised": "#3b4261",
+          "red": "#f7768e",
+          "text": "#c0caf5",
+          "tooltipBg": "#c0caf5",
+          "tooltipText": "#24283b",
+          "translation": "#ff9e64",
+          "translationOverlay": "#ff9e64"
+        },
+        "id": "storm",
+        "label": "Storm",
+        "mode": "dark"
+      },
+      {
+        "colors": {
+          "accent": "#2e7de9",
+          "activeRow": "#dfe2ea",
+          "amber": "#8c6c3e",
+          "bg": "#e1e2e7",
+          "border": "#b4c2e0",
+          "cinemaPill": "#d9e1e2e7",
+          "cueActive": "#3760bf",
+          "cueSegment": "#806172b0",
+          "cyan": "#007197",
+          "glass": "#143760bf",
+          "glassStrong": "#293760bf",
+          "green": "#587539",
+          "hoverWash": "#1f2e7de9",
+          "muted": "#6172b0",
+          "overlayMuted": "#d6daeb",
+          "overlayText": "#ffffff",
+          "panel": "#eceef4",
+          "panel2": "#dfe2ea",
+          "raised": "#d0d5e3",
+          "red": "#f52a65",
+          "text": "#3760bf",
+          "tooltipBg": "#3760bf",
+          "tooltipText": "#e1e2e7",
+          "translation": "#b15c00",
+          "translationOverlay": "#b15c00"
+        },
+        "id": "light",
+        "label": "Light",
+        "mode": "light"
+      }
+    ]
+  },
+  "type": "theme",
+  "updateUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-theme-tokyo-night/main/latest.json",
+  "version": "1.0.0"
+}
