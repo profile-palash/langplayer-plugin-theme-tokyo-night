@@ -3,4 +3,4 @@
 ## Unreleased
 
 - First Tokyo Night theme: Night, Storm, Light variants, JetBrains Mono font, colours and font only.
-- Glass variant: quite transparent liquid-glass colours, readable over bright and dark video.
+- Glass variant: liquid-glass with a bit more opaque background colours, readable over bright and dark video.

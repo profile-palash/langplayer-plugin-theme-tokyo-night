@@ -95,7 +95,7 @@ def main():
         if variant.get("glass"):
             for surface in ("panel", "panel2", "raised", "activeRow", "border"):
                 value = colors[surface]
-                assert len(value) == 9 and int(value[1:3], 16) >= 0x59, \
+                assert len(value) == 9 and int(value[1:3], 16) >= 0x73, \
                     "%s %s must stay readable glass" % (variant["id"], surface)
             # Cinema pill floats over the picture: readable over a
             # white frame and a black one.
