@@ -1,7 +1,7 @@
 {
   "apiVersion": 1,
   "author": "Palash",
-  "help": "Tokyo Night colours with the JetBrains Mono font, including a translucent Glass variant. Colours and font only; no code runs.",
+  "help": "Tokyo Night colours with the JetBrains Mono font. Colours and font only; no code runs. Glass is now its own separate theme add-on.",
   "homepage": "https://github.com/profile-palash/langplayer-plugin-theme-tokyo-night",
   "hosts": [],
   "id": "org.langplayer.theme.tokyo-night",
@@ -10,7 +10,7 @@
   "settings": [
     {
       "default": "night",
-      "help": "Night, Storm, Light, or Glass.",
+      "help": "Night, Storm, or Light.",
       "key": "variant",
       "label": "Variant",
       "options": [
@@ -25,10 +25,6 @@
         {
           "label": "Light",
           "value": "light"
-        },
-        {
-          "label": "Glass",
-          "value": "glass"
         }
       ],
       "type": "choice"
@@ -135,43 +131,10 @@
         "id": "light",
         "label": "Light",
         "mode": "light"
-      },
-      {
-        "colors": {
-          "accent": "#8ab4ff",
-          "activeRow": "#992f3a5c",
-          "amber": "#e8c07d",
-          "bg": "#14151f",
-          "border": "#807aa2f7",
-          "cinemaPill": "#c7242a3f",
-          "cueActive": "#e8ecff",
-          "cueSegment": "#807aa2f7",
-          "cyan": "#9be3ff",
-          "glass": "#3dc0caf5",
-          "glassStrong": "#61c0caf5",
-          "green": "#b5e48c",
-          "hoverWash": "#337aa2f7",
-          "muted": "#b8c2e8",
-          "overlayMuted": "#d6dcf5",
-          "overlayText": "#f2f5ff",
-          "panel": "#80242a3f",
-          "panel2": "#73292e42",
-          "raised": "#8c343a52",
-          "red": "#ff8fa3",
-          "text": "#e8ecff",
-          "tooltipBg": "#e8ecff",
-          "tooltipText": "#14151f",
-          "translation": "#ffb37a",
-          "translationOverlay": "#ffb37a"
-        },
-        "glass": true,
-        "id": "glass",
-        "label": "Glass",
-        "mode": "dark"
       }
     ]
   },
   "type": "theme",
   "updateUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-theme-tokyo-night/main/latest.json",
-  "version": "1.0.0"
+  "version": "1.1.0"
 }
