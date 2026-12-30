@@ -1,0 +1,36 @@
+name: Release
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Run tests
+        run: python3 test_plugin.py
+      - name: Build theme zip and latest.json
+        run: python3 make_release.py --version "${GITHUB_REF_NAME#v}"
+      - name: Verify checksum matches committed latest.json
+        run: |
+          expected="$(python3 -c 'import json; print(json.load(open("latest.json"))["sha256"])')"
+          actual="$(sha256sum langplayer-theme-tokyo-night-plugin.zip | cut -d' ' -f1)"
+          test "$expected" = "$actual"
+      - name: Extract verbatim CHANGELOG notes
+        run: |
+          python3 - <<'PYEOF'
+          import os, re
+          version = os.environ["GITHUB_REF_NAME"].lstrip("v")
+          text = open("CHANGELOG.md", encoding="utf-8").read()
+          m = re.search(r"^## " + re.escape(version) + r"[^\n]*\n(.*?)(?=^## |\Z)", text, re.M | re.S)
+          assert m, "no CHANGELOG section for " + version
+          open("release-notes.md", "w", encoding="utf-8").write(m.group(1).strip() + "\n")
+          PYEOF
+      - name: Publish GitHub release
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          if gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1; then gh release upload "$GITHUB_REF_NAME" langplayer-theme-tokyo-night-plugin.zip latest.json --clobber; gh release edit "$GITHUB_REF_NAME" --notes-file release-notes.md; else gh release create "$GITHUB_REF_NAME" langplayer-theme-tokyo-night-plugin.zip latest.json --title "$GITHUB_REF_NAME" --notes-file release-notes.md; fi
