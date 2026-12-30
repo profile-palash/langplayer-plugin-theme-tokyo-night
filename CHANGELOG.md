@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.0 - 2026-12-31
+
+- Removed the Glass variant: Glass is now its own separate theme add-on, so Tokyo Night keeps only its own colours. If you used Glass, install the Glass theme add-on and pick it in Settings.
+
 ## 1.0.0 - 2026-12-30
 
 - First Tokyo Night theme: Night, Storm, Light variants, JetBrains Mono font, colours and font only.
