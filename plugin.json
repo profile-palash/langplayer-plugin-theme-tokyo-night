@@ -1,12 +1,26 @@
 {
+  "aliases": [
+    "tokyo-night"
+  ],
   "apiVersion": 1,
+  "authCapability": {
+    "type": "none",
+    "userKey": false
+  },
   "author": "Palash",
+  "capabilities": [
+    "theme"
+  ],
+  "category": "Themes",
   "help": "Tokyo Night colours with the JetBrains Mono font. Colours and font only; no code runs. Glass is now its own separate theme add-on.",
   "homepage": "https://github.com/profile-palash/langplayer-plugin-theme-tokyo-night",
   "hosts": [],
   "id": "org.langplayer.theme.tokyo-night",
+  "languages": [],
+  "manifestVersion": 2,
   "name": "Tokyo Night",
   "permissions": [],
+  "replaces": [],
   "settings": [
     {
       "default": "night",
@@ -27,9 +41,12 @@
           "value": "light"
         }
       ],
+      "role": "theme.variant",
       "type": "choice"
     }
   ],
+  "settingsSchemaVersion": 2,
+  "setup": false,
   "theme": {
     "font": {
       "family": "JetBrains Mono",
@@ -136,5 +153,5 @@
   },
   "type": "theme",
   "updateUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-theme-tokyo-night/main/latest.json",
-  "version": "1.1.0"
+  "version": "1.1.1"
 }
