@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.2 - 2027-01-02
+
+- Plain wording: the add-on name, settings labels and messages now use
+  simple everyday words. No behaviour change.
+
 ## 1.1.1 - 2027-01-01
 
 - Manifest-only update for LangPlayer's pluggable add-on core: this
