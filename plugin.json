@@ -26,7 +26,7 @@
       "default": "night",
       "help": "Night, Storm, or Light.",
       "key": "variant",
-      "label": "Variant",
+      "label": "Style",
       "options": [
         {
           "label": "Night",
